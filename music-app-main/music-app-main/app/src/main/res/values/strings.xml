@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My music</string>
+    <string name="song_title_placeholder">Song Title</string>
+    <string name="song_artist_placeholder">Song Artist</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next</string>
+    <string name="prev">Prev</string>
+</resources>
